@@ -1,4 +1,5 @@
-import { business, images } from '../data/businessInfo.js'
+import { business, images, whatsappHref } from '../data/businessInfo.js'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 export default function About() {
   return (
@@ -22,11 +23,15 @@ export default function About() {
             exposed brick, wall-to-wall flash sheets and bright hex lighting over clean work stations.
           </p>
           <p className="reveal" style={{ '--d': '180ms' }}>
-            Browse the flash, bring your own idea, or start a sleeve. The best way to ask about a design or timing is to call
-            or stop by.
+            Browse the flash, bring your own idea, or start a sleeve. Booking is done on WhatsApp, in three easy steps:
           </p>
-          <a className="btn btn-clay reveal" style={{ '--d': '240ms' }} href={business.phoneHref}>
-            Talk to the shop
+          <ol className="book-steps reveal" style={{ '--d': '210ms' }}>
+            <li><strong>Tap</strong> Book on WhatsApp.</li>
+            <li><strong>Send</strong> the message that is already written for you.</li>
+            <li><strong>Chat</strong> with the shop to agree your design and date.</li>
+          </ol>
+          <a className="btn btn-wa reveal" style={{ '--d': '240ms' }} href={whatsappHref} target="_blank" rel="noopener noreferrer">
+            <WhatsAppIcon size={20} /> Book on WhatsApp
           </a>
         </div>
       </div>

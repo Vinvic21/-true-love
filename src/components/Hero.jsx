@@ -1,6 +1,7 @@
-import { Phone, MapPin, Clock, ChevronDown } from 'lucide-react'
-import { business, images } from '../data/businessInfo.js'
+import { MapPin, Clock, ChevronDown } from 'lucide-react'
+import { business, images, whatsappHref } from '../data/businessInfo.js'
 import Logo from './Logo.jsx'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 export default function Hero() {
   return (
@@ -17,11 +18,11 @@ export default function Hero() {
             <span className="h1-sub">Tattoo Club</span>
           </h1>
           <p className="lead reveal" style={{ '--d': '160ms' }}>
-            Traditional, black and grey, colour and custom tattoos in Leavenworth, Kansas. Call the shop to talk about your idea.
+            Traditional, black and grey, colour and custom tattoos in Leavenworth, Kansas. Book your appointment on WhatsApp: tap the button and send the ready-made message.
           </p>
           <div className="hero-actions reveal" style={{ '--d': '240ms' }}>
-            <a className="btn btn-clay" href={business.phoneHref}>
-              <Phone size={18} aria-hidden="true" /> Call {business.phoneDisplay}
+            <a className="btn btn-wa" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+              <WhatsAppIcon size={20} /> Book on WhatsApp
             </a>
             <a className="btn btn-ghost" href={business.mapsDirections} target="_blank" rel="noopener noreferrer">
               <MapPin size={18} aria-hidden="true" /> Get directions

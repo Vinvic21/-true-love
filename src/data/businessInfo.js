@@ -19,6 +19,9 @@ export const business = {
   category: 'Tattoo shop',
   phoneDisplay: '(913) 297-0063',
   phoneHref: 'tel:+19132970063',
+  // Booking happens on WhatsApp. The message below opens pre-filled and ready to send.
+  whatsappNumber: '13372553617',
+  whatsappDisplay: '+1 337 255 3617',
   address: {
     street: '404 S 5th St',
     city: 'Leavenworth',
@@ -28,7 +31,7 @@ export const business = {
   // NEEDS OWNER CHECK: Google listing says 12-6 pm; the window decal photo says 10 am-6 pm.
   openDays: 'Tue–Sat',
   openTime: '12 pm – 6 pm',
-  hoursNote: 'Hours can differ on holidays. Please call to confirm.',
+  hoursNote: 'Hours can differ on holidays. Please message us on WhatsApp to confirm.',
   hours: [
     ['Monday', null],
     ['Tuesday', '12 pm – 6 pm'],
@@ -44,6 +47,13 @@ export const business = {
     'https://www.google.com/maps/dir/?api=1&destination=' +
     encodeURIComponent('True Love Tattoo Club, 404 S 5th St, Leavenworth, KS 66048'),
 }
+
+export const whatsappMessage =
+  `Hello ${business.name}! \u{1F44B} I'd like to book a tattoo appointment. ` +
+  `Please let me know your next available dates and what you need from me (idea, size and placement). Thank you!`
+
+export const whatsappHref =
+  `https://wa.me/${business.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
 
 export const images = { hero: hex, wall, front, window: windowImg }
 

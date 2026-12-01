@@ -1,5 +1,6 @@
-import { Phone, MapPin, Clock, Facebook, Instagram } from 'lucide-react'
-import { business } from '../data/businessInfo.js'
+import { MapPin, Clock, Facebook, Instagram } from 'lucide-react'
+import { business, whatsappHref } from '../data/businessInfo.js'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 const dayIndex = () => (new Date().getDay() + 6) % 7 // Monday = 0
 
@@ -31,8 +32,8 @@ export default function Visit() {
               <a className="btn btn-clay" href={business.mapsDirections} target="_blank" rel="noopener noreferrer">
                 <MapPin size={18} aria-hidden="true" /> Directions
               </a>
-              <a className="btn btn-ghost" href={business.phoneHref}>
-                <Phone size={18} aria-hidden="true" /> {business.phoneDisplay}
+              <a className="btn btn-wa" href={whatsappHref} target="_blank" rel="noopener noreferrer">
+                <WhatsAppIcon size={20} /> Book on WhatsApp
               </a>
               <a className="btn btn-ghost" href={business.instagram} target="_blank" rel="noopener noreferrer">
                 <Instagram size={18} aria-hidden="true" /> Instagram

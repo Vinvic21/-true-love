@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
-import { Menu, X, Phone } from 'lucide-react'
-import { business } from '../data/businessInfo.js'
+import { Menu, X } from 'lucide-react'
+import { business, whatsappHref } from '../data/businessInfo.js'
 import Logo from './Logo.jsx'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 const links = [
   ['About', '#about'],
@@ -45,9 +46,9 @@ export default function Header() {
           </ul>
         </nav>
 
-        <a className="btn btn-clay btn-sm header-call" href={business.phoneHref}>
-          <Phone size={16} aria-hidden="true" />
-          <span>{business.phoneDisplay}</span>
+        <a className="btn btn-wa btn-sm header-call" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Book on WhatsApp">
+          <WhatsAppIcon size={18} />
+          <span>Book on WhatsApp</span>
         </a>
 
         <button

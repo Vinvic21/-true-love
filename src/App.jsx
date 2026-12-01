@@ -7,6 +7,7 @@ import Gallery from './components/Gallery.jsx'
 import ShopTour from './components/ShopTour.jsx'
 import Visit from './components/Visit.jsx'
 import Footer from './components/Footer.jsx'
+import WhatsAppFloat from './components/WhatsAppFloat.jsx'
 import useReveal from './hooks/useReveal.js'
 
 export default function App() {
@@ -25,6 +26,7 @@ export default function App() {
         <Visit />
       </main>
       <Footer />
+      <WhatsAppFloat />
     </>
   )
 }

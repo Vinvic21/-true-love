@@ -20,7 +20,7 @@ export const business = {
   phoneDisplay: '(913) 297-0063',
   phoneHref: 'tel:+19132970063',
   // Booking happens on WhatsApp. The message below opens pre-filled and ready to send.
-  whatsappNumber: '1936758 1151',
+  whatsappNumber: '19367581151',
   whatsappDisplay: '+1 936 758 1151',
   address: {
     street: '404 S 5th St',
